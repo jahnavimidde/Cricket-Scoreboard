@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url("https://media.zenfs.com/en/the_independent_us_sports_articles_270/7d7e05076d5ef7a0eaa05f59a67b3a77") no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  text-align: center;
+}
+
+.scoreboard {
+  background: rgba(0,0,0,0.7);
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 700px;
+  box-shadow: 0px 0px 20px black;
+}
+#playersList {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  padding: 5px 0;
+  background: rgba(0,0,0,0.5); /* semi-transparent to show text */
+  display: inline-block;
+  border-radius: 5px;
+}
+.striker {
+  font-weight: bold;
+  color: yellow;
+}
+.non-striker {
+  font-weight:bold;
+  color: rgb(229, 16, 240); /* changed from white to light blue */
+}
+
+.out-player {
+  color: gray; /* optional: mark out players as gray */
+  text-decoration: line-through;
+}
+
+
+h1, h2, h3 {
+  margin: 10px 0;
+}
+
+#teamScore {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+li {
+  margin: 5px 0;
+}
+
+.buttons button {
+  margin: 5px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  background: green;
+  color: white;
+  cursor: pointer;
+}
+
+.buttons button:hover {
+  background: darkgreen;
+}
+
+.reset {
+  background: red;
+  margin-top: 10px;
+}
+
+.reset:hover {
+  background: darkred;
+}
